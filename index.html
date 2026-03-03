@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accident Detection Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Accident Detection Voice Check</h1>
+  <button id="start-button">Start Voice Check</button>
+  <div id="transcription-result"></div>
+  <p id="error-message" hidden>Your browser doesn't support Speech Recognition.</p>
+
+  <!-- Firebase SDK for Realtime Database -->
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
+
+  <!-- Your JS -->
+  <script src="speech-api.js"></script>
+</body>
+</html>
